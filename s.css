@@ -1,0 +1,31 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+    body{
+        font-family: 'Poppins', sans-serif;
+        background: #0a0a0a;
+    }
+    .btn{
+    position: absolute;
+    background-color: #0751f1;
+    color: #f9f5f5;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    top: calc(50% - 300px);
+    left: calc(50% - 100px);
+    padding-top: 10px;
+    border-radius: 10px;
+
+    }
+   .user{
+    font-size: 30px;
+    font-weight: 500;
+    margin-top: 100px;
+    padding: 10px;
+    background-color: #f9f5f5;
+    color: #000;
+    border-radius: 50px;
+   }
